@@ -65,7 +65,8 @@
             ],
             "matchPackagePrefixes": [
                 "github.com/go-git/",
-                "github.com/pjbgf/sha1cd"
+                "github.com/pjbgf/sha1cd",
+                "github.com/hiddeco/sshsig"
             ]
         },
         {
@@ -85,7 +86,8 @@
             ],
             "matchPackagePrefixes": [
                 "github.com/go-git/",
-                "github.com/pjbgf/sha1cd"
+                "github.com/pjbgf/sha1cd",
+                "github.com/hiddeco/sshsig"
             ],
             "matchUpdateTypes": [
                 "major",
