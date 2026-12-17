@@ -97,9 +97,8 @@ Please report security vulnerabilities privately using GitHub's private
 vulnerability reporting on the `go-git/go-git` repository at
 https://github.com/go-git/go-git/security/advisories/new. This applies to all
 repositories in the `go-git` org, so please name the affected repository in
-the report. Alternatively, reports can be sent to
-go-git-security@googlegroups.com. Do not publicly disclose the details of the
-vulnerability until a fix has been implemented and released.
+the report. Do not publicly disclose the details of the vulnerability until a
+fix has been implemented and released.
 
 Before reporting, please confirm the issue reproduces against the latest
 commit on the default branch of the affected repository. Reports must include:
